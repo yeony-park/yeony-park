@@ -11,11 +11,11 @@ Hi, I'm **Yeonjeong Park**, an **AI Engineer** turning ideas into practical serv
 <!--START_SECTION:waka_languages-->
 
 ```txt
-Markdown                 22 hrs 40 mins    ███████████████░░░░░░░░░░  59.01 %
-Python                   7 hrs 15 mins     █████░░░░░░░░░░░░░░░░░░░░  18.91 %
-Other                    4 hrs 57 mins     ███░░░░░░░░░░░░░░░░░░░░░░  12.90 %
-Text                     1 hr 34 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   4.10 %
-JavaScript               1 hr 4 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   2.82 %
+Markdown                 21 hrs 16 mins    ███████████████░░░░░░░░░░  60.24 %
+Python                   7 hrs 15 mins     █████░░░░░░░░░░░░░░░░░░░░  20.58 %
+Other                    4 hrs 46 mins     ███░░░░░░░░░░░░░░░░░░░░░░  13.51 %
+Text                     1 hr 29 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   4.20 %
+Bash                     17 mins           ░░░░░░░░░░░░░░░░░░░░░░░░░   0.82 %
 ```
 
 <!--END_SECTION:waka_languages-->
@@ -26,11 +26,11 @@ JavaScript               1 hr 4 mins       █░░░░░░░░░░░�
 <!--START_SECTION:waka_projects-->
 
 ```txt
-Obsidian                 26 hrs 34 mins    █████████████████░░░░░░░░  69.16 %
-refer_agent              3 hrs 14 mins     ██░░░░░░░░░░░░░░░░░░░░░░░   8.44 %
-jodal-quest              2 hrs 56 mins     ██░░░░░░░░░░░░░░░░░░░░░░░   7.65 %
-toy_sdk                  1 hr 58 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   5.14 %
-bookface                 28 mins           ░░░░░░░░░░░░░░░░░░░░░░░░░   1.22 %
+Obsidian                 26 hrs 34 mins    ███████████████████░░░░░░  75.24 %
+refer_agent              3 hrs 14 mins     ██░░░░░░░░░░░░░░░░░░░░░░░   9.18 %
+toy_sdk                  1 hr 58 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   5.59 %
+03-SK증권                  24 mins           ░░░░░░░░░░░░░░░░░░░░░░░░░   1.16 %
+scratch-2026-11-27-d7d69 18 mins           ░░░░░░░░░░░░░░░░░░░░░░░░░   0.88 %
 ```
 
 <!--END_SECTION:waka_projects-->
