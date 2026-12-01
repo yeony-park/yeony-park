@@ -22,9 +22,12 @@ if (!response.ok) {
 const { data } = await response.json();
 const readmePath = "README.md";
 let readme = await readFile(readmePath, "utf8");
-const projects = (data.projects ?? []).filter(
-  ({ name }) => !String(name).startsWith("yeony-park-profile"),
-);
+// Numbered work-folder labels can include private client names.
+const isPublicProject = ({ name }) => {
+  const label = String(name).normalize("NFKC").trim();
+  return !label.startsWith("yeony-park-profile") && !/^\d+\s*[-_.:/]\s*/u.test(label);
+};
+const projects = (data.projects ?? []).filter(isPublicProject);
 
 const renderRows = (rows = []) => {
   if (rows.length === 0) {
