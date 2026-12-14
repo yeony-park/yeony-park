@@ -11,8 +11,8 @@ Hi, I'm **Yeonjeong Park**, an **AI Engineer** turning ideas into practical serv
 <!--START_SECTION:waka_languages-->
 
 ```txt
-Markdown                 16 hrs 17 mins    ███████████████░░░░░░░░░░  58.55 %
-Other                    10 hrs 31 mins    █████████░░░░░░░░░░░░░░░░  37.83 %
+Markdown                 16 hrs 17 mins    ███████████████░░░░░░░░░░  58.57 %
+Other                    10 hrs 31 mins    █████████░░░░░░░░░░░░░░░░  37.81 %
 Python                   57 mins           █░░░░░░░░░░░░░░░░░░░░░░░░   3.46 %
 TypeScript               1 min             ░░░░░░░░░░░░░░░░░░░░░░░░░   0.11 %
 Text                     0 secs            ░░░░░░░░░░░░░░░░░░░░░░░░░   0.05 %
@@ -26,7 +26,7 @@ Text                     0 secs            ░░░░░░░░░░░░�
 <!--START_SECTION:waka_projects-->
 
 ```txt
-Obsidian                 25 hrs 1 min      ██████████████████████░░░  89.95 %
+Obsidian                 25 hrs 1 min      ██████████████████████░░░  89.98 %
 refer_agent              44 mins           █░░░░░░░░░░░░░░░░░░░░░░░░   2.67 %
 Yontology                21 mins           ░░░░░░░░░░░░░░░░░░░░░░░░░   1.27 %
 sks-agent                19 mins           ░░░░░░░░░░░░░░░░░░░░░░░░░   1.15 %
