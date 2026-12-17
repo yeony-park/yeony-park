@@ -11,11 +11,11 @@ Hi, I'm **Yeonjeong Park**, an **AI Engineer** turning ideas into practical serv
 <!--START_SECTION:waka_languages-->
 
 ```txt
-Markdown                 14 hrs 25 mins    █████████████░░░░░░░░░░░░  50.86 %
-Other                    10 hrs 53 mins    ██████████░░░░░░░░░░░░░░░  38.39 %
-Python                   1 hr 41 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   5.96 %
-TypeScript               49 mins           █░░░░░░░░░░░░░░░░░░░░░░░░   2.93 %
-HTML                     30 mins           ░░░░░░░░░░░░░░░░░░░░░░░░░   1.82 %
+Markdown                 16 hrs 47 mins    ███████████████░░░░░░░░░░  59.61 %
+Other                    8 hrs 7 mins      ███████░░░░░░░░░░░░░░░░░░  28.85 %
+Python                   1 hr 37 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   5.76 %
+TypeScript               49 mins           █░░░░░░░░░░░░░░░░░░░░░░░░   2.95 %
+HTML                     30 mins           ░░░░░░░░░░░░░░░░░░░░░░░░░   1.83 %
 ```
 
 <!--END_SECTION:waka_languages-->
@@ -26,11 +26,11 @@ HTML                     30 mins           ░░░░░░░░░░░░�
 <!--START_SECTION:waka_projects-->
 
 ```txt
-Obsidian                 23 hrs 3 mins     ████████████████████░░░░░  81.27 %
-refer_agent              1 hr 39 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   5.85 %
-sks-agent                56 mins           █░░░░░░░░░░░░░░░░░░░░░░░░   3.29 %
-GenOS                    43 mins           █░░░░░░░░░░░░░░░░░░░░░░░░   2.57 %
-Yontology                21 mins           ░░░░░░░░░░░░░░░░░░░░░░░░░   1.24 %
+Obsidian                 22 hrs 51 mins    ████████████████████░░░░░  81.12 %
+refer_agent              1 hr 54 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   6.80 %
+sks-agent                56 mins           █░░░░░░░░░░░░░░░░░░░░░░░░   3.31 %
+GenOS                    43 mins           █░░░░░░░░░░░░░░░░░░░░░░░░   2.59 %
+광고심사                     12 mins           ░░░░░░░░░░░░░░░░░░░░░░░░░   0.71 %
 ```
 
 <!--END_SECTION:waka_projects-->
