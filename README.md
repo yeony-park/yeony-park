@@ -11,11 +11,11 @@ Hi, I'm **Yeonjeong Park**, an **AI Engineer** turning ideas into practical serv
 <!--START_SECTION:waka_languages-->
 
 ```txt
-Other                    23 hrs 24 mins    ████████████████░░░░░░░░░  64.84 %
-Python                   6 hrs 16 mins     ████░░░░░░░░░░░░░░░░░░░░░  17.37 %
-Text                     2 hrs 58 mins     ██░░░░░░░░░░░░░░░░░░░░░░░   8.24 %
-Markdown                 1 hr 49 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   5.06 %
-JSON                     1 hr 1 min        █░░░░░░░░░░░░░░░░░░░░░░░░   2.85 %
+Other                    16 hrs 48 mins    ██████████████░░░░░░░░░░░  56.98 %
+Python                   6 hrs 16 mins     █████░░░░░░░░░░░░░░░░░░░░  21.26 %
+Text                     2 hrs 58 mins     ███░░░░░░░░░░░░░░░░░░░░░░  10.09 %
+Markdown                 1 hr 49 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   6.19 %
+JSON                     1 hr 1 min        █░░░░░░░░░░░░░░░░░░░░░░░░   3.49 %
 ```
 
 <!--END_SECTION:waka_languages-->
@@ -26,11 +26,11 @@ JSON                     1 hr 1 min        █░░░░░░░░░░░�
 <!--START_SECTION:waka_projects-->
 
 ```txt
-Obsidian                 32 hrs 56 mins    ███████████████████████░░  91.28 %
-genos-decision-import    51 mins           █░░░░░░░░░░░░░░░░░░░░░░░░   2.37 %
-refer_agent              46 mins           █░░░░░░░░░░░░░░░░░░░░░░░░   2.15 %
-Downloads                14 mins           ░░░░░░░░░░░░░░░░░░░░░░░░░   0.66 %
-bookface                 2 mins            ░░░░░░░░░░░░░░░░░░░░░░░░░   0.10 %
+Obsidian                 26 hrs 21 mins    ██████████████████████░░░  89.33 %
+genos-decision-import    51 mins           █░░░░░░░░░░░░░░░░░░░░░░░░   2.90 %
+refer_agent              46 mins           █░░░░░░░░░░░░░░░░░░░░░░░░   2.63 %
+Downloads                14 mins           ░░░░░░░░░░░░░░░░░░░░░░░░░   0.80 %
+bookface                 2 mins            ░░░░░░░░░░░░░░░░░░░░░░░░░   0.12 %
 ```
 
 <!--END_SECTION:waka_projects-->
